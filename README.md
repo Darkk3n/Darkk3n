@@ -38,10 +38,16 @@ These projects are my "Side Quests"—work done in my free time to experiment wi
     * Ships zero client-side JavaScript by default for fast mobile loads, with a mobile-first, fully static layout deployed on Vercel.
 * **[Pizza Shop](https://github.com/Darkk3n/pizza-shop)**
     * A full-stack point-of-sale system for pizza restaurants, built with **Next.js 16**, **React 19** and **Tailwind CSS 4** on an **ASP.NET 10** Minimal API (**C# 14**) with **PostgreSQL**.
-    * Features a live kitchen board, automatic inventory deduction on every order, recipe cost management, sales analytics, and role-based access, backed by 115 API tests and GitHub Actions CI.
+    * Features a live kitchen board, automatic inventory deduction on every order, recipe cost management, sales analytics, and role-based access, backed by API tests and GitHub Actions CI.
 * **[Prostore](https://github.com/Darkk3n/prostore)**
     * A modern e-commerce storefront built with Next.js 16, React 19 and Tailwind CSS.
     * Features Prisma-backed product, cart and order workflows plus credential auth, PayPal/Stripe checkout, admin dashboards, and upload-driven media support.
+ 
+#### 🤖 AI-Assisted Builds
+* **[VehiBot](https://github.com/Darkk3n/vehibot)**
+    * A vehicle copilot on **Telegram** and web chat that tracks insurance, registration and maintenance in natural language, with automatic reminders.
+    * Team hackathon project (CódigoFacilito + AWS), built largely with AI assistance, using **Python**, **AWS serverless** services and **React**.
+    * My area: the Telegram integration, AI engine, conversational experience and web chat.
 ---
 
 ### 🛠️ My Tech Stack
