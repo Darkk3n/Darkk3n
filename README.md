@@ -22,23 +22,18 @@
 ### 🌙 After-Hours Labs
 These projects are my "Side Quests"—work done in my free time to experiment with new technologies and solve real-world problems.
 
-#### 🖥️ Desktop & Backend Engineering
-* **[Engineering Management System](https://github.com/Darkk3n/EngineeringManagement)**
-    * *Technical Prototype* built with **C# & .NET 8**.
-    * Focuses on **Entity Framework Core 8**, Dependency Injection, and programmatic PDF automation using iText 9.
-    * Designed for complex personnel certification tracking in industrial environments.
-* **[Treasury Toolkit](https://github.com/Darkk3n/treasury-toolkit)**
-    * A lightweight desktop productivity tool built with **C# & .NET 10** to handle batch file operations.
-    * Features robust structural string manipulation (Regex matching, prefix/suffix insertion, pattern replacements) and asynchronous UI updates.
-    * Built to automate repetitive local asset workflows with zero external dependencies.
-
 #### 🌐 Modern Web Development
-* **[Jurídico Aduanero AGS](https://github.com/Darkk3n/customs-consultancy)**
-    * A production landing page for a Mexican customs-law consultancy, migrated from React/Vite to **Astro 6** and **Tailwind CSS 4**.
-    * Ships zero client-side JavaScript by default for fast mobile loads, with a mobile-first, fully static layout deployed on Vercel.
 * **[Pizza Shop](https://github.com/Darkk3n/pizza-shop)**
     * A full-stack point-of-sale system for pizza restaurants, built with **Next.js 16**, **React 19** and **Tailwind CSS 4** on an **ASP.NET 10** Minimal API (**C# 14**) with **PostgreSQL**.
     * Features a live kitchen board, automatic inventory deduction on every order, recipe cost management, sales analytics, and role-based access, backed by API tests and GitHub Actions CI.
+* **[Finanzas YG](https://github.com/Darkk3n/yg-finance)**
+    * A private expense tracker and pay-period forecast for a two-person household, built as an installable PWA (iPhone home screen plus desktop) to replace a shared spreadsheet. UI in Spanish (MX).
+    * Built with **React 19**, **TypeScript**, **Vite** and **Tailwind CSS 4** on a **FastAPI** (Python) backend with **PostgreSQL**, deployed on Vercel.
+    * Models real-world money rules: twice-monthly pay periods, credit-card statement cycles, interest-free installment plans and a multi-month forecast per person, with exact `Decimal` amounts and passwordless **passkey (WebAuthn)** sign-in.
+    * In active development; also my hands-on way of learning Python and FastAPI coming from C#/.NET, built with Claude Code.
+* **[Jurídico Aduanero AGS](https://github.com/Darkk3n/customs-consultancy)**
+    * A production landing page for a Mexican customs-law consultancy, migrated from React/Vite to **Astro 6** and **Tailwind CSS 4**.
+    * Ships zero client-side JavaScript by default for fast mobile loads, with a mobile-first, fully static layout deployed on Vercel.
 * **[Prostore](https://github.com/Darkk3n/prostore)**
     * A modern e-commerce storefront built with Next.js 16, React 19 and Tailwind CSS.
     * Features Prisma-backed product, cart and order workflows plus credential auth, PayPal/Stripe checkout, admin dashboards, and upload-driven media support.
@@ -48,6 +43,17 @@ These projects are my "Side Quests"—work done in my free time to experiment wi
     * A vehicle copilot on **Telegram** and web chat that tracks insurance, registration and maintenance in natural language, with automatic reminders.
     * Team hackathon project (CódigoFacilito + AWS), built largely with AI assistance, using **Python**, **AWS serverless** services and **React**.
     * My area: the Telegram integration, AI engine, conversational experience and web chat.
+
+#### 🖥️ Desktop & Backend Engineering
+* **[Treasury Toolkit](https://github.com/Darkk3n/treasury-toolkit)**
+    * A lightweight desktop productivity tool built with **C# & .NET 10** to handle batch file operations.
+    * Features robust structural string manipulation (Regex matching, prefix/suffix insertion, pattern replacements) and asynchronous UI updates.
+    * Built to automate repetitive local asset workflows with zero external dependencies.
+* **[Engineering Management System](https://github.com/Darkk3n/EngineeringManagement)**
+    * *Technical Prototype* built with **C# & .NET 8**.
+    * Focuses on **Entity Framework Core 8**, Dependency Injection, and programmatic PDF automation using iText 9.
+    * Designed for complex personnel certification tracking in industrial environments.
+
 ---
 
 ### 🛠️ My Tech Stack
